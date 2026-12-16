@@ -1,1 +1,11 @@
-# bot.js
+{
+  "name": "robux-bot",
+  "version": "1.0.0",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "grammy": "^1.30.0"
+  }
+}
